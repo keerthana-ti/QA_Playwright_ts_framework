@@ -45,3 +45,6 @@ Thumbs.db
 
 # Semgrep virtual environment
 .semgrep-venv/
+
+# Dependency Check - local installation and database
+security/tools/sca/dependency-check/
